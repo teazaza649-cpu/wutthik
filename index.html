@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio - วุฒิไกร เอมทอง</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: "Segoe UI", sans-serif;
+    }
+
+    body{
+      background:#0f0f0f;
+      color:#e5e5e5;
+      line-height:1.7;
+    }
+
+    header{
+      background:linear-gradient(135deg,#111,#1f1f1f,#2b2b2b);
+      padding:70px 20px;
+      text-align:center;
+      border-bottom:1px solid #333;
+    }
+
+    header h1{
+      font-size:48px;
+      letter-spacing:2px;
+      margin-bottom:10px;
+      color:#ffffff;
+    }
+
+    header p{
+      color:#9ca3af;
+      margin:6px 0;
+      font-size:16px;
+    }
+
+    .container{
+      width:90%;
+      max-width:1000px;
+      margin:auto;
+      padding:40px 0;
+    }
+
+    .card{
+      background:#1a1a1a;
+      margin-bottom:25px;
+      padding:30px;
+      border-radius:18px;
+      border:1px solid #2e2e2e;
+      transition:0.3s;
+      box-shadow:0 4px 15px rgba(0,0,0,0.3);
+    }
+
+    .card:hover{
+      transform:translateY(-5px);
+      border-color:#555;
+    }
+
+    .card h2{
+      color:#ffffff;
+      margin-bottom:18px;
+      padding-bottom:10px;
+      border-bottom:1px solid #333;
+      font-size:24px;
+      letter-spacing:1px;
+    }
+
+    .card p,
+    .card li{
+      color:#cfcfcf;
+      font-size:16px;
+    }
+
+    ul{
+      padding-left:20px;
+    }
+
+    .skills{
+      margin-top:10px;
+    }
+
+    .skills span{
+      display:inline-block;
+      background:#2a2a2a;
+      color:#f3f4f6;
+      padding:10px 16px;
+      margin:6px;
+      border-radius:30px;
+      border:1px solid #444;
+      font-size:14px;
+      transition:0.3s;
+    }
+
+    .skills span:hover{
+      background:#3b3b3b;
+      border-color:#777;
+    }
+
+    footer{
+      text-align:center;
+      padding:25px;
+      background:#111;
+      color:#888;
+      border-top:1px solid #333;
+      margin-top:30px;
+      font-size:14px;
+    }
+
+    @media(max-width:768px){
+
+      header h1{
+        font-size:34px;
+      }
+
+      .card{
+        padding:22px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>วุฒิไกร เอมทอง</h1>
+    <p>รหัสนักศึกษา : 6650100838</p>
+    <p>คณะการจัดการโลจิสติกส์และซัพพลายเชน สาขา LTM</p>
+  </header>
+
+  <div class="container">
+
+    <div class="card">
+      <h2>About Me</h2>
+
+      <p>
+        สวัสดีครับ ผมชื่อ วุฒิไกร เอมทอง 
+        ปัจจุบันกำลังศึกษาด้านการจัดการโลจิสติกส์และซัพพลายเชน 
+        สาขา LTM มีความสนใจด้านเทคโนโลยีดิจิทัล 
+        การบริหารจัดการระบบโลจิสติกส์ และการพัฒนาเว็บไซต์เบื้องต้น 
+        ชอบเรียนรู้สิ่งใหม่ ๆ และพัฒนาทักษะของตนเองอยู่เสมอ
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Education</h2>
+
+      <ul>
+        <li>คณะการจัดการโลจิสติกส์และซัพพลายเชน</li>
+        <li>สาขา LTM (Logistics and Transportation Management)</li>
+        <li>สนใจด้าน Supply Chain และ Digital Logistics</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Skills</h2>
+
+      <div class="skills">
+        <span>Logistics Management</span>
+        <span>Microsoft Excel</span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>AI Tools</span>
+        <span>Communication</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Experience & Projects</h2>
+
+      <ul>
+        <li>ฝึกงานด้านคลังสินค้าและการจัดการสินค้า</li>
+        <li>ศึกษาการใช้ AI เพื่อช่วยวิเคราะห์ข้อมูล</li>
+        <li>ออกแบบเว็บไซต์ Portfolio ด้วย HTML และ CSS</li>
+        <li>ฝึกสร้าง Dashboard และ Data Visualization</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Goals</h2>
+
+      <p>
+        ต้องการพัฒนาความรู้ด้านโลจิสติกส์และเทคโนโลยีดิจิทัล 
+        เพื่อเติบโตในสายงานด้าน Supply Chain 
+        และการจัดการระบบสมัยใหม่ในอนาคต
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Contact</h2>
+
+      <p>Email : student@example.com</p>
+      <p>Phone : 000-000-0000</p>
+    </div>
+
+  </div>
+
+  <footer>
+    <p>© 2026 Portfolio Website | Wuttikrai Emthong</p>
+  </footer>
+
+</body>
+</html>
